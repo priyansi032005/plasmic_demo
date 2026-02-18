@@ -26259,11 +26259,6 @@
         },
         {
           "assetId": "wHxRurTu5oBStFUFN2ELdm",
-          "type": "projectCss",
-          "checksum": "dd1e02fecd2df1fac58ffc1cc9123541"
-        },
-        {
-          "assetId": "wHxRurTu5oBStFUFN2ELdm",
           "checksum": "3b5ca9449264debf05a5dffbe0f8d977",
           "type": "projectModule"
         },
@@ -26546,6 +26541,11 @@
           "type": "icon",
           "assetId": "CtBLLGBWH5Iz",
           "checksum": "9043fcf61184f40c2f541e6497e693b9"
+        },
+        {
+          "assetId": "wHxRurTu5oBStFUFN2ELdm",
+          "type": "projectCss",
+          "checksum": "dd1e02fecd2df1fac58ffc1cc9123541"
         }
       ],
       "codegenVersion": "0.0.3"
