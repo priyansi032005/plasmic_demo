@@ -1,0 +1,35 @@
+.ariaTooltip:global(.__wab_instance) {
+  box-sizing: border-box;
+  position: relative;
+  color: #ffffff;
+}
+.slotTargetTrigger {
+  color: var(--token-HP6bICP5JZCt);
+  font-family: var(--token-4ntiI-lRNbts);
+  font-size: var(--token--8ejhg0UKDyQ);
+  line-height: var(--token-PX8HslMWXiT8);
+}
+.text__jlPl9 {
+  position: relative;
+}
+.overlayArrow:global(.__wab_instance):global(.__wab_instance) {
+  max-width: 100%;
+}
+.freeBox {
+  display: flex;
+  position: relative;
+  background: var(--token-M-HJIDgJYuh-);
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: flex-start;
+  width: auto;
+  row-gap: var(--token-shLI97uDdpkn);
+  border-radius: var(--token-WL-churAckaR);
+  padding: var(--token-WiLAn1HchxDl);
+}
+.slotTargetContent {
+  color: var(--token-1kq1vfhTBakV);
+  font-family: var(--token-4ntiI-lRNbts);
+  font-size: var(--token--8ejhg0UKDyQ);
+  line-height: var(--token-PX8HslMWXiT8);
+}

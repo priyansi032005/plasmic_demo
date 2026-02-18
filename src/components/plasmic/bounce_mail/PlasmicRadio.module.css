@@ -1,0 +1,54 @@
+.ariaRadio:global(.__wab_instance) {
+  position: relative;
+  display: flex;
+  flex-direction: row;
+  justify-content: flex-start;
+  align-items: center;
+  cursor: pointer;
+  box-sizing: border-box;
+  color: var(--token-HP6bICP5JZCt);
+  font-family: var(--token-4ntiI-lRNbts);
+  font-size: var(--token--8ejhg0UKDyQ);
+  line-height: var(--token-PX8HslMWXiT8);
+  width: 100%;
+  column-gap: var(--token-WL-churAckaR);
+  min-width: 0;
+}
+.ariaRadio[data-disabled]:global(.__wab_instance) {
+  cursor: not-allowed;
+  opacity: 0.5;
+  pointer-events: none;
+}
+.freeBox__wgwkL {
+  display: flex;
+  position: relative;
+  width: var(--token-KcsKu9jD8FFc);
+  height: var(--token-KcsKu9jD8FFc);
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  border-radius: 99px;
+  border: 2px solid var(--token-ZvyFFId0EDAT);
+}
+.ariaRadio[data-selected] .freeBox__wgwkL {
+  background: var(--token-vT7Es0Vd2U_A);
+  border-color: var(--token-vT7Es0Vd2U_A);
+}
+.ariaRadio[data-focus-visible] .freeBox__wgwkL {
+  outline-offset: 1px;
+  outline-style: solid;
+  outline-color: var(--token-vT7Es0Vd2U_A);
+  outline-width: 2px;
+}
+.freeBox__gs2UV {
+  position: relative;
+  background: #ffffff;
+  display: none;
+  border-radius: 99px;
+}
+.ariaRadio[data-selected] .freeBox__gs2UV {
+  width: var(--token-SBzEdcohIHOn);
+  height: var(--token-SBzEdcohIHOn);
+  flex-shrink: 0;
+  display: block;
+}
